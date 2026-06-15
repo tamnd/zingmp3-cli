@@ -1,0 +1,10 @@
+title       = "zingmp3"
+baseURL     = "https://zingmp3-cli.tamnd.com/"
+description = "A command line for zingmp3."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/zingmp3-cli"
